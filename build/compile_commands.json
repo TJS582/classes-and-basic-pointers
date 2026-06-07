@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/crsp/SoftwareDev/cpp/examples/classes/build",
+  "command": "/usr/bin/c++   -std=c++20 -Wall -Wextra -Wpedantic -g -o CMakeFiles/classes-example.dir/main.cpp.o -c /home/crsp/SoftwareDev/cpp/examples/classes/main.cpp",
+  "file": "/home/crsp/SoftwareDev/cpp/examples/classes/main.cpp",
+  "output": "CMakeFiles/classes-example.dir/main.cpp.o"
+},
+{
+  "directory": "/home/crsp/SoftwareDev/cpp/examples/classes/build",
+  "command": "/usr/bin/c++   -std=c++20 -Wall -Wextra -Wpedantic -g -o CMakeFiles/classes-example.dir/classes-example.cpp.o -c /home/crsp/SoftwareDev/cpp/examples/classes/classes-example.cpp",
+  "file": "/home/crsp/SoftwareDev/cpp/examples/classes/classes-example.cpp",
+  "output": "CMakeFiles/classes-example.dir/classes-example.cpp.o"
+}
+]

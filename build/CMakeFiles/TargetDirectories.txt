@@ -1,0 +1,3 @@
+/home/crsp/SoftwareDev/cpp/examples/classes/build/CMakeFiles/classes-example.dir
+/home/crsp/SoftwareDev/cpp/examples/classes/build/CMakeFiles/edit_cache.dir
+/home/crsp/SoftwareDev/cpp/examples/classes/build/CMakeFiles/rebuild_cache.dir
